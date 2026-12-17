@@ -22,3 +22,4 @@ cat /output/entry.txt
 line, 1–120 characters, non-blank) and refuses to write — exiting
 non-zero — if it would fail, then writes it to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`).
+The program is deterministic: repeated runs write byte-identical output.

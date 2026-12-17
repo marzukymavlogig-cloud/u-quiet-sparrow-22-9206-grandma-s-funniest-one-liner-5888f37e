@@ -1,6 +1,7 @@
 // Grandma's Funniest One-Liner — make.fun entry
 // Writes exactly one line of text (max 120 characters) to
 // $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt), per the gate.
+// Deterministic: no randomness, time, network, or dependencies.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
